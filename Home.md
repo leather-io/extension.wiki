@@ -13,7 +13,7 @@ When the Hiro Wallet is installed, a script is injected to the page, and a new o
 if (window.StacksProvider) {
   // User has Hiro Wallet installed 🥳 
 } else {
-  // User does not have Hiro Wallet installed
+  // Prompt user to install the wallet
 }
 ```
 

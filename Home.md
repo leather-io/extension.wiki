@@ -23,18 +23,18 @@ The _StacksProvider_ is a JavaScript object injected into web pages of users wit
 
 ### authenticationRequest
 
-This method accepts an encoded JWT payload, and returns a JWT payload signed with the users `dataPrivateKey`. A wallet popup will open, requesting the user select an account.
-
 `StacksProvider.authenticationRequest(encodedJwt: string) => Promise<string>`
+
+This method accepts an encoded JWT payload, and returns a JWT payload signed with the users `dataPrivateKey`. A wallet popup will open, requesting the user select an account.
 
 ### transactionRequest
 
-This method accepts an JWT payload with an unsigned transaction encrypted with the app's `appPrivateKey`. This is decoded, decrypted, validated, and the user prompted to confirm the transaction be signed and broadcast.
-
 `StacksProvider.transactionRequest(encodedJwt: string) => Promise<SponsoredFinishedTxPayload | FinishedTxPayload>`
+
+This method accepts an JWT payload with an unsigned transaction encrypted with the app's `appPrivateKey`. This is decoded, decrypted, validated, and the user prompted to confirm the transaction be signed and broadcast.
 
 ### getProductInfo
 
-Returns information about the users Hiro Wallet installation
-
 `StacksProvider.getProductInfo() => { version: string, name: string, meta: { tag: string; commit: string } }`
+
+Returns information about the users Hiro Wallet installation

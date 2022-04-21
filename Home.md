@@ -7,7 +7,7 @@ Looking to integrate the Hiro Wallet with your app? [Check out `@stacks/connect`
 
 ## Getting started
 
-When the Hiro Wallet is installed, a script is injected to the page, and a new object `StacksProvider` assigned to the global `window`.
+When the Hiro Wallet is installed, a script is injected to the page, and a new object `StacksProvider` assigned to the global `window` variable.
 
 ```ts
 if (window.StacksProvider) {

@@ -1,5 +1,5 @@
 
-# `StacksProvider`
+# App Developers' Guide
 
 This documentation covers the _StacksProvider_, a JavaScript object that is injected into web pages of users with the Hiro Wallet web extension installed.
 

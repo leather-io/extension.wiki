@@ -1,9 +1,9 @@
 
 # App Developers' Guide
 
-This documentation explains how developers can interact with the Hiro Wallet. 
+This documentation explains how developers can interact with the Hiro Wallet. This is relevant for app developers looking to craft their own onboarding user experience.
 
-Looking to integrate the Hiro Wallet with your app? [Check out `@stacks/connect` →](https://github.com/hirosystems/connect)
+Looking to easily integrate the Hiro Wallet with your app? [Check out `@stacks/connect` →](https://github.com/hirosystems/connect)
 
 ## Getting started
 

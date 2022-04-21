@@ -1,7 +1,7 @@
 
 # App Developers' Guide
 
-This documentation covers the _StacksProvider_, a JavaScript object that is injected into web pages of users with the Hiro Wallet web extension installed.
+This documentation explains how developers can interact with the Hiro Wallet. 
 
 Looking to integrate the Hiro Wallet with your app? [Check out `@stacks/connect` →](https://github.com/hirosystems/connect)
 
@@ -16,3 +16,7 @@ if (window.StacksProvider) {
   // User does not have Hiro Wallet installed
 }
 ```
+
+## `StacksProvider`
+
+The _StacksProvider_ is a JavaScript object  injected into web pages of users with the Hiro Wallet web extension installed.
